@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 参考 D:\work\01 的 Material 3 深色配色 -->
+    <color name="bg">#111113</color>
+    <color name="bar">#111113</color>
+    <color name="surface">#17171A</color>
+    <color name="surface_variant">#26262B</color>
+    <color name="surface_high">#35353C</color>
+    <color name="accent">#E57373</color>
+    <color name="accent_pressed">#EF8A8A</color>
+    <color name="primary_container">#5C1A1A</color>
+    <color name="on_primary">#3A0A0A</color>
+    <color name="on_primary_container">#FFDAD6</color>
+    <color name="text">#ECECEF</color>
+    <color name="text_dim">#B9B9C2</color>
+    <color name="text_faint">#8A8A94</color>
+    <color name="outline">#3C3C44</color>
+    <color name="icon">#ECECEF</color>
+    <color name="icon_dim">#B9B9C2</color>
+    <color name="danger">#FFB4AB</color>
+    <color name="scrim">#B3000000</color>
+</resources>

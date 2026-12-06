@@ -1,0 +1,67 @@
+/*
+ * JM 漫画 - 注入式广告屏蔽样式
+ * 由 MainActivity 在页面加载时注入，只作用于目标站点。
+ * 深色主题与阅读模式样式见 theme.css（始终注入）。
+ */
+
+/* ---------- 广告容器 / 广告位 ---------- */
+.ad-wrapper,
+[data-ad-group],
+[data-ad-id],
+[data-group^="photo_"],
+[data-group^="album_"],
+[data-group^="content_"],
+[data-group^="all_"],
+[data-group^="home_"],
+[data-group^="index_"],
+[data-group^="top_"],
+[data-group^="bottom_"],
+[data-group^="video_"],
+[data-group^="game_"],
+[data-group^="sticky"],
+[data-group$="_sticky"],
+[class*="_sticky"],
+[class*="ae65e2-f_1"],
+[id^="ae65e2-f_1"],
+.pop-list,
+.group-notice,
+.spnotice,
+.adblock-gif-overlay-root,
+#billboard-modal,
+#guide-modal,
+#bouns-popup,
+#adblock-modal,
+ins.adsbygoogle,
+iframe[src*="chnsrv"],
+iframe[src*="exosrv"],
+iframe[src*="blanmanager"],
+iframe[src*="juicyads"],
+iframe[src*="trafficjunky"],
+iframe[src*="googlesyndication"],
+iframe[src*="doubleclick"],
+iframe[id^="adsbox"],
+iframe[id^="aswift_"],
+img[src*="hzhcbkj"],
+img[src*="/adblock/"],
+a[href*="attdownload"],
+a[href*="afengy"],
+a[href*="qcshorturl"],
+a[href*="sharkcloud"],
+a[href*="jm-uu.cc"],
+a[href*="poxzn"],
+a[href*="labsda"],
+a[href*="hitgame4us"],
+a[href*="sqzkm"],
+a[href*="u.jd.com"] {
+    display: none !important;
+    visibility: hidden !important;
+    height: 0 !important;
+    width: 0 !important;
+    overflow: hidden !important;
+}
+
+/* 广告关闭后残留的遮罩 / 固定层 */
+body > .modal-backdrop,
+body > .black-back {
+    display: none !important;
+}

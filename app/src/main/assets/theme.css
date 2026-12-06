@@ -1,0 +1,898 @@
+/*
+ * JM 漫画 - 站点深色主题
+ * 参考 D:\work\01 的 Material 3 红黑配色，由 App 在页面加载时注入。
+ * 只改颜色与外观，不改动站点结构、脚本与图片解码逻辑。
+ */
+
+:root {
+    --jmv-bg: #111113;
+    --jmv-surface: #17171A;
+    --jmv-surface-2: #26262B;
+    --jmv-surface-3: #35353C;
+    --jmv-outline: #3C3C44;
+    --jmv-text: #ECECEF;
+    --jmv-text-dim: #B9B9C2;
+    --jmv-text-faint: #8A8A94;
+    --jmv-accent: #E57373;
+    --jmv-accent-strong: #EF8A8A;
+    --jmv-container: #5C1A1A;
+    --jmv-on-container: #FFDAD6;
+}
+
+html,
+html body {
+    background: var(--jmv-bg) !important;
+    background-color: var(--jmv-bg) !important;
+    color: var(--jmv-text) !important;
+}
+
+html body {
+    background-image: none !important;
+}
+
+::selection {
+    background: var(--jmv-container) !important;
+    color: var(--jmv-on-container) !important;
+}
+
+a {
+    color: var(--jmv-accent) !important;
+}
+
+a:hover,
+a:focus {
+    color: var(--jmv-accent-strong) !important;
+}
+
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6 {
+    color: var(--jmv-text) !important;
+}
+
+p, span, div, li, td, th, dt, dd, label, legend, small, strong, em, b, i {
+    border-color: var(--jmv-outline);
+}
+
+.text-dark {
+    color: var(--jmv-text) !important;
+}
+
+.text-muted,
+.help-block,
+.caption,
+.text-faint {
+    color: var(--jmv-text-faint) !important;
+}
+
+.text-primary {
+    color: var(--jmv-accent) !important;
+}
+
+hr {
+    border-color: var(--jmv-surface-2) !important;
+}
+
+/* ---------- 顶部导航 ---------- */
+
+.navbar,
+.navbar-inverse,
+#Comic_Top_Nav,
+.navbar-fixed-top,
+.navbar-static-top {
+    background: var(--jmv-bg) !important;
+    background-color: var(--jmv-bg) !important;
+    background-image: none !important;
+    border-color: var(--jmv-surface-2) !important;
+    box-shadow: none !important;
+}
+
+.navbar-inverse .navbar-brand,
+.navbar-brand,
+.navbar-inverse .navbar-nav > li > a,
+.navbar-inverse .navbar-link,
+.top-menu-link {
+    color: var(--jmv-text) !important;
+    background: transparent !important;
+}
+
+.navbar-inverse .navbar-brand:hover,
+.navbar-inverse .navbar-nav > li > a:hover,
+.navbar-inverse .navbar-nav > li > a:focus,
+.top-menu-link:hover {
+    color: var(--jmv-accent) !important;
+    background: transparent !important;
+}
+
+.navbar-inverse .navbar-nav > .active > a,
+.navbar-inverse .navbar-nav > .active > a:hover,
+.navbar-inverse .navbar-nav > .active > a:focus,
+.navbar-inverse .navbar-nav > .open > a,
+.navbar-inverse .navbar-nav > .open > a:hover,
+.navbar-inverse .navbar-nav > .open > a:focus {
+    background: var(--jmv-container) !important;
+    color: var(--jmv-on-container) !important;
+}
+
+.navbar-inverse .navbar-toggle {
+    border-color: var(--jmv-outline) !important;
+}
+
+.navbar-inverse .navbar-toggle:hover,
+.navbar-inverse .navbar-toggle:focus {
+    background: var(--jmv-surface-2) !important;
+}
+
+.navbar-inverse .navbar-toggle .icon-bar {
+    background-color: var(--jmv-text-dim) !important;
+}
+
+.navbar-inverse .navbar-collapse,
+.navbar-inverse .navbar-form {
+    border-color: var(--jmv-surface-2) !important;
+}
+
+.navbar-inverse .navbar-nav > .dropdown > a .caret {
+    border-top-color: var(--jmv-text-dim) !important;
+    border-bottom-color: var(--jmv-text-dim) !important;
+}
+
+/* ---------- 面板 / 卡片 / 列表 ---------- */
+
+.panel,
+.panel-default,
+.well,
+.jumbotron,
+.thumbnail,
+.news_card,
+.partial-item,
+.gamelib_block,
+.outsidenotice,
+.list-col {
+    background: var(--jmv-surface) !important;
+    background-color: var(--jmv-surface) !important;
+    background-image: none !important;
+    border: 1px solid var(--jmv-surface-2) !important;
+    border-radius: 12px !important;
+    box-shadow: none !important;
+    color: var(--jmv-text) !important;
+}
+
+.panel > .panel-heading,
+.panel-default > .panel-heading,
+.panel-footer {
+    background: transparent !important;
+    background-image: none !important;
+    border-color: var(--jmv-surface-2) !important;
+    color: var(--jmv-text) !important;
+}
+
+.panel-title,
+.panel-title > a,
+.news_card .title,
+.news_card a,
+.video-title,
+.title-truncate,
+.title-truncate-index,
+.gamelib_name_block,
+.gamelib_block_header,
+.gamelib_block_footer,
+.blog_a,
+.talk-title {
+    color: var(--jmv-text) !important;
+}
+
+.panel-title > a:hover,
+.news_card a:hover,
+.video-title:hover,
+.blog_a:hover,
+.talk-title:hover {
+    color: var(--jmv-accent) !important;
+}
+
+.panel-body,
+.panel-footer {
+    color: var(--jmv-text) !important;
+}
+
+.list-group-item {
+    background: var(--jmv-surface) !important;
+    border-color: var(--jmv-surface-2) !important;
+    color: var(--jmv-text) !important;
+}
+
+.list-group-item:nth-child(odd) {
+    background: var(--jmv-surface) !important;
+}
+
+.list-group-item:hover,
+.list-group-item:focus,
+a.list-group-item:hover,
+a.list-group-item:focus {
+    background: var(--jmv-surface-2) !important;
+    color: var(--jmv-text) !important;
+}
+
+.list-group-item.active,
+.list-group-item.active:hover,
+.list-group-item.active:focus {
+    background: var(--jmv-container) !important;
+    border-color: var(--jmv-accent) !important;
+    color: var(--jmv-on-container) !important;
+}
+
+.list-group-item-heading {
+    color: var(--jmv-text) !important;
+}
+
+.list-group-item-text {
+    color: var(--jmv-text-dim) !important;
+}
+
+/* 封面网格：只处理文字与遮罩，不改图片尺寸 */
+.thumb-overlay-albums {
+    background: transparent !important;
+}
+
+.thumb-overlay-albums .video-title,
+.thumb-overlay-albums .label-sub {
+    color: #FFFFFF !important;
+}
+
+.label-sub,
+.label-latest,
+.label-category,
+.label-star,
+.label-loveicon,
+.category-icon {
+    background: rgba(0, 0, 0, 0.62) !important;
+    color: #FFFFFF !important;
+    border: 0 !important;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
+}
+
+.label-loveicon .glyphicon,
+.label-star .fa,
+.label-latest .fa {
+    color: #FFFFFF !important;
+}
+
+.tag-block,
+.tags a,
+.tags span {
+    background: var(--jmv-surface-2) !important;
+    border: 1px solid var(--jmv-outline) !important;
+    border-radius: 999px !important;
+    color: var(--jmv-text-dim) !important;
+    padding: 3px 10px !important;
+    margin: 2px 4px 2px 0 !important;
+    display: inline-block;
+}
+
+.tag-block:hover,
+.tags a:hover {
+    background: var(--jmv-container) !important;
+    border-color: var(--jmv-accent) !important;
+    color: var(--jmv-on-container) !important;
+}
+
+/* ---------- 按钮 ---------- */
+
+.btn {
+    border-radius: 999px !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+}
+
+.btn-default {
+    background: var(--jmv-surface-2) !important;
+    border-color: var(--jmv-outline) !important;
+    color: var(--jmv-text) !important;
+}
+
+.btn-default:hover,
+.btn-default:focus,
+.btn-default:active,
+.btn-default.active,
+.open > .dropdown-toggle.btn-default {
+    background: var(--jmv-surface-3) !important;
+    border-color: var(--jmv-outline) !important;
+    color: var(--jmv-text) !important;
+}
+
+.btn-primary,
+.btn-danger,
+.btn-success,
+.btn-info,
+.btn-warning {
+    background: var(--jmv-accent) !important;
+    background-image: none !important;
+    border-color: var(--jmv-accent) !important;
+    color: #3A0A0A !important;
+    font-weight: 600;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active,
+.btn-primary.active,
+.btn-danger:hover,
+.btn-danger:focus,
+.btn-success:hover,
+.btn-success:focus,
+.btn-info:hover,
+.btn-info:focus,
+.btn-warning:hover,
+.btn-warning:focus {
+    background: var(--jmv-accent-strong) !important;
+    border-color: var(--jmv-accent-strong) !important;
+    color: #3A0A0A !important;
+}
+
+.btn-link,
+.btn-link:hover,
+.btn-link:focus {
+    color: var(--jmv-accent) !important;
+}
+
+.btn-group > .btn + .btn {
+    border-left-color: rgba(0, 0, 0, 0.18) !important;
+}
+
+/* ---------- 表单 ---------- */
+
+.form-control,
+input[type="text"],
+input[type="search"],
+input[type="password"],
+input[type="email"],
+input[type="number"],
+textarea,
+select {
+    background: #1D1D21 !important;
+    background-color: #1D1D21 !important;
+    background-image: none !important;
+    border: 1px solid var(--jmv-outline) !important;
+    border-radius: 10px !important;
+    color: var(--jmv-text) !important;
+    box-shadow: none !important;
+}
+
+.form-control:focus,
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: var(--jmv-accent) !important;
+    box-shadow: 0 0 0 2px rgba(229, 115, 115, 0.18) !important;
+}
+
+.form-control::-webkit-input-placeholder,
+input::placeholder,
+textarea::placeholder {
+    color: var(--jmv-text-faint) !important;
+}
+
+select option {
+    background: #1D1D21 !important;
+    color: var(--jmv-text) !important;
+}
+
+.input-group-addon,
+.input-group-btn .btn {
+    background: var(--jmv-surface-2) !important;
+    border-color: var(--jmv-outline) !important;
+    color: var(--jmv-text-dim) !important;
+}
+
+/* ---------- 弹窗 ---------- */
+
+.modal-content {
+    background: var(--jmv-surface) !important;
+    background-image: none !important;
+    border: 1px solid var(--jmv-outline) !important;
+    border-radius: 16px !important;
+    box-shadow: 0 16px 48px rgba(0, 0, 0, 0.65) !important;
+    color: var(--jmv-text) !important;
+}
+
+.modal-header,
+.modal-footer {
+    border-color: var(--jmv-surface-2) !important;
+}
+
+.modal-title,
+.modal-body,
+.modal-footer {
+    color: var(--jmv-text) !important;
+}
+
+.modal-backdrop,
+.modal-backdrop.in {
+    background: #000000 !important;
+    opacity: 0.72 !important;
+}
+
+.close,
+.modal-header .close {
+    color: var(--jmv-text-dim) !important;
+    opacity: 0.9 !important;
+    text-shadow: none !important;
+}
+
+.close:hover,
+.close:focus {
+    color: var(--jmv-accent) !important;
+    opacity: 1 !important;
+}
+
+.popover,
+.tooltip-inner {
+    background: var(--jmv-surface-2) !important;
+    color: var(--jmv-text) !important;
+    border-color: var(--jmv-outline) !important;
+}
+
+.popover-title {
+    background: var(--jmv-surface-3) !important;
+    color: var(--jmv-text) !important;
+    border-color: var(--jmv-outline) !important;
+}
+
+/* ---------- 下拉 / 分页 / 面包屑 ---------- */
+
+.dropdown-menu {
+    background: #1D1D21 !important;
+    border: 1px solid var(--jmv-outline) !important;
+    border-radius: 12px !important;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6) !important;
+}
+
+.dropdown-menu > li > a {
+    color: var(--jmv-text) !important;
+}
+
+.dropdown-menu > li > a:hover,
+.dropdown-menu > li > a:focus,
+.dropdown-menu > .active > a {
+    background: var(--jmv-surface-2) !important;
+    color: var(--jmv-accent) !important;
+}
+
+.dropdown-menu .divider {
+    background: var(--jmv-surface-2) !important;
+}
+
+.pagination > li > a,
+.pagination > li > span,
+.pager li > a,
+.pager li > span {
+    background: var(--jmv-surface) !important;
+    border-color: var(--jmv-outline) !important;
+    color: var(--jmv-text-dim) !important;
+}
+
+.pagination > li > a:hover,
+.pagination > li > span:hover,
+.pagination > .active > a,
+.pagination > .active > span,
+.pager li > a:hover {
+    background: var(--jmv-container) !important;
+    border-color: var(--jmv-accent) !important;
+    color: var(--jmv-on-container) !important;
+}
+
+.pagination > .disabled > a,
+.pagination > .disabled > span {
+    background: var(--jmv-surface) !important;
+    color: var(--jmv-text-faint) !important;
+    border-color: var(--jmv-surface-2) !important;
+}
+
+.breadcrumb {
+    background: transparent !important;
+    color: var(--jmv-text-faint) !important;
+}
+
+.breadcrumb > li + li:before {
+    color: var(--jmv-text-faint) !important;
+}
+
+.breadcrumb > .active {
+    color: var(--jmv-text-dim) !important;
+}
+
+/* ---------- 表格 / 进度 / 徽标 ---------- */
+
+.table > thead > tr > th,
+.table > tbody > tr > th,
+.table > tfoot > tr > th {
+    background: var(--jmv-surface-2) !important;
+    border-color: var(--jmv-outline) !important;
+    color: var(--jmv-text) !important;
+}
+
+.table > tbody > tr > td,
+.table > tfoot > tr > td {
+    border-color: var(--jmv-surface-2) !important;
+    color: var(--jmv-text-dim) !important;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) {
+    background: #1B1B1F !important;
+}
+
+.table-hover > tbody > tr:hover {
+    background: var(--jmv-surface-2) !important;
+}
+
+.progress {
+    background: var(--jmv-surface-2) !important;
+    box-shadow: none !important;
+}
+
+.progress-bar {
+    background: var(--jmv-accent) !important;
+    box-shadow: none !important;
+}
+
+.badge {
+    background: var(--jmv-surface-3) !important;
+    color: var(--jmv-text) !important;
+}
+
+.label-default {
+    background: var(--jmv-surface-3) !important;
+    color: var(--jmv-text) !important;
+}
+
+/* ---------- 提示条 ---------- */
+
+.alert {
+    background: var(--jmv-surface-2) !important;
+    border: 1px solid var(--jmv-outline) !important;
+    border-radius: 12px !important;
+    color: var(--jmv-text) !important;
+}
+
+.alert-success {
+    background: #12241A !important;
+    border-color: #245C38 !important;
+    color: #A8E6C0 !important;
+}
+
+.alert-info {
+    background: #12202A !important;
+    border-color: #24506B !important;
+    color: #A8D8F0 !important;
+}
+
+.alert-warning {
+    background: #2A2113 !important;
+    border-color: #6B5320 !important;
+    color: #F0D9A8 !important;
+}
+
+.alert-danger {
+    background: #2A1516 !important;
+    border-color: #6B2A2C !important;
+    color: #FFB4AB !important;
+}
+
+/* ---------- 页脚 / 站点自定义块 ---------- */
+
+.footer,
+.footer-container,
+.footer-pad,
+.thewayhome,
+.sns-block,
+#sns-block {
+    background: transparent !important;
+    background-image: none !important;
+    border-color: var(--jmv-surface-2) !important;
+    color: var(--jmv-text-faint) !important;
+}
+
+.footer a,
+.sns-block a {
+    color: var(--jmv-text-dim) !important;
+}
+
+.footer a:hover,
+.sns-block a:hover {
+    color: var(--jmv-accent) !important;
+}
+
+.outsidenotice {
+    border-left: 3px solid var(--jmv-accent) !important;
+    color: var(--jmv-text-dim) !important;
+}
+
+.gamelib_btn_main {
+    background: var(--jmv-container) !important;
+    color: var(--jmv-on-container) !important;
+}
+
+.gamelib_block_img,
+.gamelib_img {
+    background: var(--jmv-surface-2) !important;
+}
+
+.talk-more-btn,
+.talk-more-btn a {
+    color: var(--jmv-accent) !important;
+}
+
+/* ---------- 阅读页 ---------- */
+
+.photo_center_div,
+.panel-body {
+    background: transparent !important;
+    background-color: transparent !important;
+}
+
+.photo_center_div {
+    background: #0B0B0D !important;
+}
+
+.scramble-page {
+    background: #0B0B0D !important;
+    border: 0 !important;
+    box-shadow: none !important;
+}
+
+.ph-bottom,
+.phpage-bottom,
+.switch-block,
+#phmore-block,
+#phpage-block {
+    background: var(--jmv-surface) !important;
+    background-image: none !important;
+    border-color: var(--jmv-surface-2) !important;
+    color: var(--jmv-text) !important;
+}
+
+.ph-active,
+.switch-block .active {
+    color: var(--jmv-accent) !important;
+}
+
+/* ---------- 滚动条 ---------- */
+
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--jmv-bg);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--jmv-surface-3);
+    border-radius: 3px;
+}
+
+/* ---------- 站点自带浅色块 / 内联浅色 ---------- */
+
+.star_icon,
+.tag_cloud,
+.tag_cloud a,
+.in-season-contect,
+.btnmg li,
+.episode li,
+.close-btn,
+.ph-bottom li,
+.phoneclass a,
+.ph-social,
+.search-box,
+.box-search-block,
+.comment,
+.new-comment,
+.vote-box,
+.not-voted,
+.comic_tag,
+.footer-links,
+#guide-modal .modal-head,
+#guide-modal .modal-body > ul li,
+#guide-modal .modal-body > div span > b {
+    background: var(--jmv-surface-2) !important;
+    background-color: var(--jmv-surface-2) !important;
+    color: var(--jmv-text) !important;
+    border-color: var(--jmv-outline) !important;
+}
+
+.episode li.current_series {
+    background: var(--jmv-container) !important;
+    color: var(--jmv-on-container) !important;
+    border-color: var(--jmv-accent) !important;
+}
+
+.text-white,
+.video-title,
+.label-sub,
+.title,
+.gamelib_block .title {
+    color: #FFFFFF !important;
+}
+
+/* 手机底栏：站点把图标文字写死成深灰，统一改为浅色 / 强调色 */
+.ph-bottom a,
+.ph-bottom span,
+.ph-bottom i,
+.ph-bottom .fa {
+    color: var(--jmv-text-dim) !important;
+}
+
+.ph-bottom .ph-active a,
+.ph-bottom .ph-active span,
+.ph-bottom .ph-active i,
+.ph-bottom .ph-active .fa {
+    color: var(--jmv-accent) !important;
+}
+
+table,
+.table,
+.table .table,
+.table-striped > tbody > tr:nth-child(odd) > td,
+.table-striped > tbody > tr:nth-child(odd) > th {
+    background: transparent !important;
+    background-color: transparent !important;
+}
+
+.comment-body,
+.mail-unread,
+.mail-read,
+table .subject-read a,
+table .subject-unread a,
+table .user a,
+table .enter p {
+    color: var(--jmv-text-dim) !important;
+}
+
+.nav > li > a:hover,
+.nav > li > a:focus {
+    background: var(--jmv-surface-2) !important;
+    color: var(--jmv-text) !important;
+}
+
+.nav-tabs {
+    border-color: var(--jmv-surface-2) !important;
+}
+
+.nav-tabs > li > a {
+    color: var(--jmv-text-dim) !important;
+}
+
+.nav-tabs > li.active > a,
+.nav-tabs > li.active > a:hover,
+.nav-tabs > li.active > a:focus {
+    background: var(--jmv-container) !important;
+    color: var(--jmv-on-container) !important;
+    border-color: transparent !important;
+}
+
+.separator,
+.hr {
+    border-color: var(--jmv-surface-2) !important;
+    box-shadow: none !important;
+}
+
+.hr .inner {
+    background: var(--jmv-surface-2) !important;
+}
+
+.tag_cloud a:hover {
+    background: var(--jmv-container) !important;
+    color: var(--jmv-on-container) !important;
+}
+
+/* 站点内联浅色底（#fff / white / #ececec）统一压暗 */
+[style*="background-color: #fff"],
+[style*="background-color:#fff"],
+[style*="background: #fff"],
+[style*="background:#fff"],
+[style*="background-color: white"],
+[style*="background-color:#ececec"] {
+    background-color: var(--jmv-surface) !important;
+}
+
+/* ---------- 阅读模式（独立于广告拦截，始终注入） ---------- */
+
+html.jmv-reader,
+html.jmv-reader body {
+    background: #000000 !important;
+}
+
+html.jmv-reader body {
+    padding-top: 0 !important;
+    margin: 0 !important;
+    overflow-x: hidden !important;
+}
+
+html.jmv-reader #Comic_Top_Nav,
+html.jmv-reader .top-menu,
+html.jmv-reader .top-menu-wrapper,
+html.jmv-reader .navbar,
+html.jmv-reader .ph-bottom,
+html.jmv-reader .phpage-bottom,
+html.jmv-reader .switch-group-block,
+html.jmv-reader .footer,
+html.jmv-reader .footer-container,
+html.jmv-reader .footer-pad,
+html.jmv-reader .black-back,
+html.jmv-reader .alert,
+html.jmv-reader #notice,
+html.jmv-reader .thewayhome,
+html.jmv-reader .sns-block,
+html.jmv-reader #sns-block {
+    display: none !important;
+}
+
+html.jmv-reader #wrapper {
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+html.jmv-reader #wrapper > .container,
+html.jmv-reader .container {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+html.jmv-reader .panel,
+html.jmv-reader .panel-default {
+    margin: 0 !important;
+    background: #000000 !important;
+    border: 0 !important;
+    box-shadow: none !important;
+}
+
+html.jmv-reader .panel-heading {
+    display: none !important;
+}
+
+html.jmv-reader .panel-body {
+    padding: 0 !important;
+    margin: 0 !important;
+    background: #000000 !important;
+}
+
+html.jmv-reader .photo_center_div {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #000000 !important;
+}
+
+html.jmv-reader .photo_center_div .row,
+html.jmv-reader .thumb-overlay-albums {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+html.jmv-reader .scramble-page,
+html.jmv-reader .owl-carousel-page .center {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    background: #000000 !important;
+}
+
+html.jmv-reader .scramble-page canvas,
+html.jmv-reader .scramble-page img,
+html.jmv-reader .scramble-page video,
+html.jmv-reader .owl-carousel-page canvas,
+html.jmv-reader .owl-carousel-page img {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    margin: 0 auto !important;
+}

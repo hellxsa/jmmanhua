@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JM 漫画</string>
+    <string name="back">返回</string>
+    <string name="home">首页</string>
+    <string name="bookmark">收藏</string>
+    <string name="refresh">刷新</string>
+    <string name="more">菜单</string>
+    <string name="retry">重试</string>
+    <string name="exit_reader">退出阅读模式</string>
+    <string name="close">关闭</string>
+    <string name="delete">删除</string>
+    <string name="cancel">取消</string>
+
+    <string name="tab_home">首页</string>
+    <string name="tab_library">书架</string>
+    <string name="tab_search">搜索</string>
+    <string name="tab_settings">设置</string>
+
+    <string name="age_title">年龄确认</string>
+    <string name="age_message">本应用用于浏览成人漫画内容，仅面向已满 18 周岁的成年人。\n\n继续使用即表示你确认已满 18 周岁，并自愿查看相关内容。若你未满 18 周岁，请立即退出。</string>
+    <string name="age_confirm">我已满 18 岁</string>
+    <string name="age_exit">未满 18 岁，退出</string>
+
+    <string name="home_title">发现</string>
+    <string name="home_section_latest">最新更新</string>
+    <string name="home_continue">继续阅读</string>
+    <string name="home_empty">暂时没有可显示的漫画</string>
+    <string name="home_empty_hint">下拉刷新或稍后再试</string>
+    <string name="home_loading">正在加载首页…</string>
+    <string name="home_error">首页加载失败</string>
+
+    <string name="library_title">书架</string>
+    <string name="library_empty">书架还是空的</string>
+    <string name="library_empty_hint">在漫画详情页点击右上角星标，即可收藏到这里</string>
+    <string name="library_go_home">去首页逛逛</string>
+    <string name="library_count">共 %1$d 个收藏</string>
+    <string name="library_delete_title">删除收藏</string>
+
+    <string name="search_title">搜索</string>
+    <string name="search_hint">输入漫画名 / 关键词</string>
+    <string name="search_action">搜索</string>
+    <string name="search_source_hint">搜索目标站点的漫画库</string>
+    <string name="search_history">最近搜索</string>
+    <string name="search_history_empty">还没有搜索记录</string>
+    <string name="search_clear_history">清除搜索历史</string>
+    <string name="search_status">找到 %1$d 个结果</string>
+    <string name="search_more">加载更多</string>
+    <string name="search_no_results">没有找到相关漫画</string>
+    <string name="search_loading">正在搜索…</string>
+    <string name="search_error">搜索失败</string>
+
+    <string name="album_title">漫画详情</string>
+    <string name="album_loading">正在加载详情…</string>
+    <string name="album_error">详情加载失败</string>
+    <string name="album_read">开始阅读</string>
+    <string name="album_continue">继续阅读</string>
+    <string name="album_continue_page">继续阅读 · 第 %1$d 页</string>
+    <string name="album_chapters">章节</string>
+    <string name="album_description">简介</string>
+    <string name="album_pages">共 %1$d 页</string>
+    <string name="album_progress">已读 %1$d / %2$d 页</string>
+    <string name="album_unread">尚未开始阅读</string>
+    <string name="album_author">作者：%1$s</string>
+    <string name="album_no_desc">暂无简介</string>
+    <string name="album_chapter_page">第 %1$d 页</string>
+
+    <string name="reader_title">阅读</string>
+    <string name="reader_page">%1$d / %2$d</string>
+    <string name="reader_next">下一话</string>
+    <string name="reader_loading">正在加载漫画…</string>
+    <string name="reader_error">漫画加载失败</string>
+    <string name="reader_retry">重试</string>
+
+    <string name="settings_title">设置</string>
+    <string name="settings_account">账号</string>
+    <string name="settings_login">登录 / 注册</string>
+    <string name="settings_login_desc">登录后可收藏、评论并同步站点数据</string>
+    <string name="settings_logout">退出登录</string>
+    <string name="settings_logout_desc">清除站点登录状态</string>
+    <string name="settings_appearance">阅读</string>
+    <string name="settings_data">数据</string>
+    <string name="settings_about">关于</string>
+    <string name="settings_adblock">广告拦截</string>
+    <string name="settings_adblock_desc">拦截广告与统计请求，减少页面加载负担</string>
+    <string name="settings_auto_reader">进入阅读页自动全屏</string>
+    <string name="settings_auto_reader_desc">打开漫画阅读页时自动进入沉浸模式</string>
+    <string name="settings_keep_on">阅读时保持屏幕常亮</string>
+    <string name="settings_keep_on_desc">阅读页防止自动息屏</string>
+    <string name="settings_clear_cache">清除网页缓存</string>
+    <string name="settings_clear_cache_desc">清除内置加载器的网页缓存</string>
+    <string name="settings_clear_image_cache">清除图片缓存</string>
+    <string name="settings_clear_image_cache_desc">释放已缓存的漫画封面与内页图片</string>
+    <string name="settings_clear_history">清除搜索历史</string>
+    <string name="settings_clear_history_desc">删除本机保存的搜索关键词</string>
+    <string name="settings_clear_progress">清除阅读进度</string>
+    <string name="settings_clear_progress_desc">删除本机保存的所有阅读位置</string>
+    <string name="settings_about_app">关于 JM 漫画</string>
+    <string name="settings_version">版本</string>
+    <string name="settings_version_value">2.0.1</string>
+    <string name="settings_disclaimer">本应用是第三方客户端，不存储、不托管任何漫画内容，所有内容均来自你访问的网站。请遵守当地法律法规，仅限 18 岁以上成年人使用。</string>
+
+    <string name="menu_title">菜单</string>
+    <string name="menu_reader_enter">进入阅读模式</string>
+    <string name="menu_reader_exit">退出阅读模式</string>
+    <string name="menu_reader_desc">隐藏站点栏与广告，全屏观看</string>
+    <string name="menu_refresh">刷新页面</string>
+    <string name="menu_refresh_home">刷新首页</string>
+    <string name="menu_copy">复制当前链接</string>
+    <string name="menu_adblock">广告拦截</string>
+    <string name="menu_adblock_on">已开启</string>
+    <string name="menu_adblock_off">已关闭</string>
+    <string name="menu_clear_cache">清除缓存</string>
+    <string name="menu_about">关于</string>
+    <string name="menu_login">登录 / 注册</string>
+
+    <string name="about_title">关于</string>
+    <string name="about_message">JM 漫画 v2.0.1\n\n· 原生首页 / 书架 / 搜索 / 设置\n· 原生漫画阅读器，自动保存阅读进度\n· 直接读取站点漫画图片 CDN\n· 本次已拦截广告请求：%1$d 个\n\n本应用为第三方客户端，不存储、不托管、不提供任何漫画内容，所有内容均来自你访问的网站。请遵守当地法律法规，仅限 18 岁以上成年人使用。</string>
+    <string name="about_ok">知道了</string>
+
+    <string name="toast_adblocked">已拦截外部广告链接</string>
+    <string name="toast_popup">已拦截弹窗广告</string>
+    <string name="toast_bookmark_added">已加入书架</string>
+    <string name="toast_bookmark_removed">已取消收藏</string>
+    <string name="toast_reader_enter">阅读模式：点击屏幕中央显示/隐藏菜单</string>
+    <string name="toast_reader_exit">已退出阅读模式</string>
+    <string name="toast_reader_photo_only">阅读模式仅适用于漫画阅读页</string>
+    <string name="toast_copied">链接已复制</string>
+    <string name="toast_cache_cleared">网页缓存已清除</string>
+    <string name="toast_image_cache_cleared">图片缓存已清除</string>
+    <string name="toast_history_cleared">搜索历史已清除</string>
+    <string name="toast_progress_cleared">阅读进度已清除</string>
+    <string name="toast_no_bookmarks">书架是空的</string>
+    <string name="toast_no_progress">暂无阅读进度</string>
+    <string name="toast_back_again">再按一次退出</string>
+    <string name="toast_download_unsupported">应用内暂不支持下载</string>
+    <string name="toast_external_blocked">已拦截外部跳转</string>
+    <string name="toast_adblock_on">广告拦截已开启</string>
+    <string name="toast_adblock_off">广告拦截已关闭</string>
+    <string name="toast_login_success">登录成功</string>
+    <string name="toast_logged_out">已退出登录</string>
+    <string name="toast_load_error">加载失败，请稍后重试</string>
+    <string name="toast_cookie_cleared">站点登录状态已清除</string>
+</resources>
